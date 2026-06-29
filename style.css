@@ -1,0 +1,60 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.6; 
+    transition: background 0.4s, color 0.4s; 
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #4a90e2;
+    color: white;
+    transition: background 0.3s;
+}
+button:hover { background: #357abd; }
+
+.dark-mode { background-color: #1a1a1a; color: #f4f4f4; }
+.dark-mode button { background: #666; }
+
+
+#gallery { 
+    text-align: center; 
+    padding: 30px; 
+    background: rgba(0,0,0,0.05); 
+    border-radius: 10px; 
+    margin-bottom: 30px; 
+}
+#main-image { 
+    border-radius: 8px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+    margin-bottom: 20px;
+    max-width: 100%;
+}
+
+
+#contact { 
+    padding: 30px; 
+    border: 1px solid #ddd; 
+    border-radius: 10px; 
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+}
+
+
+.error { color: #e74c3c; font-weight: bold; }
+.success { color: #27ae60; font-weight: bold; }

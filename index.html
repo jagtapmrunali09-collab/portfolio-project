@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="theme-toggle">Toggle Dark/Light Mode</button>
+
+    <section id="gallery">
+        <h2>My Projects</h2>
+        <img id="main-image" src="images/project1.png" alt="Project Preview" width="300">
+        <br>
+        <button onclick="changeImage('project1.png')">View AdhikarAI</button>
+        <button onclick="changeImage('project2.png')">View Planyx</button>
+        <button onclick="changeImage('profile.jpeg')">View Profile</button>
+        <button onclick="changeImage('icon_js.png')">View JS Icon</button>
+        <button onclick="changeImage('icon_python.png')">View Python Icon</button>
+        <button onclick="changeImage('icon_sql.png')">View SQL Icon</button>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+            <input type="text" id="email" placeholder="Email">
+            <textarea id="message" placeholder="Message (min 10 chars)"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="feedback"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
